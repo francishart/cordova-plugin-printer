@@ -21,6 +21,8 @@
 
 #include "APPPrinterItem.h"
 
+#import <UIKit/UIKit.h>
+
 @implementation APPPrinterItem
 
 #pragma mark -

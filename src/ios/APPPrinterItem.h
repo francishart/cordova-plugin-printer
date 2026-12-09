@@ -19,6 +19,8 @@
  under the License.
  */
 
+#import <Foundation/Foundation.h>
+
 @interface APPPrinterItem : NSObject
 
 + (id) ItemFromURL:(NSString *)url;
